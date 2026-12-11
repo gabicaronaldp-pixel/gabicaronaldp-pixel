@@ -41,5 +41,6 @@ Link: https://gabica-portolio.web.app/
 BS in Computer Engineering: Universidad De Dagupan (2024–Present).
 
 <img width="1917" height="846" alt="image" src="https://github.com/user-attachments/assets/0734b46f-551c-435b-bcd1-78ee89b53136" />
-![Uploading image.png…]()
+<img width="1917" height="840" alt="image" src="https://github.com/user-attachments/assets/33e7d1a8-4f65-4d15-b085-cdaa2020fddb" />
+
 
