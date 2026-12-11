@@ -2,7 +2,8 @@
   I am a Computer Engineering Student at Universidad De Dagupan and a Freelance System Developer & Engineer specializing in robotics, bionics, and automation. I thrive at the intersection of hardware and software, building "Smart Campus" solutions and autonomous systems.
 
 My Portfolio Website:
-<img width="1908" height="917" alt="image" src="https://github.com/user-attachments/assets/a6a4a050-2b7c-4d34-8757-8a10679d105a" />
+<img width="1917" height="917" alt="image" src="https://github.com/user-attachments/assets/2922e7cf-7ee3-4aa2-a8c6-b42a2ba95633" />
+
 Link: https://gabica-portolio.web.app/
 
 🛠️ Professional Focus
@@ -38,3 +39,7 @@ Link: https://gabica-portolio.web.app/
 🎓 Education & Affiliations
 
 BS in Computer Engineering: Universidad De Dagupan (2024–Present).
+
+<img width="1917" height="846" alt="image" src="https://github.com/user-attachments/assets/0734b46f-551c-435b-bcd1-78ee89b53136" />
+![Uploading image.png…]()
+
